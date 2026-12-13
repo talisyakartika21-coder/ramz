@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — Ramadhan Saputra</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css?v=13" />
+</head>
+<body>
+  <!-- INTRO ANIMASI PETIR KUNING -->
+  <div id="lightning-intro" class="intro-overlay">
+    <canvas id="lightning-canvas"></canvas>
+    <div class="intro-content">
+      <h1 class="intro-title">Ramadhan Saputra</h1>
+      <p class="intro-portfolio">Portfolio</p>
+      <div class="intro-underline"></div>
+    </div>
+    <button id="skipIntro" class="skip-btn">Lewati animasi</button>
+  </div>
+
+  <!-- EFEK CAHAYA LATAR BIRU MUDA -->
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+  <div class="bg-grid"></div>
+
+  <!-- FLOATING PILL NAVBAR -->
+  <header class="nav-wrapper">
+    <nav class="pill-nav" id="pillNav">
+      <div class="nav-indicator" id="navIndicator">
+        <span class="nav-mascot" title="Halo!">⚡</span>
+      </div>
+      <a href="#home" class="nav-item active" data-section="home">Home</a>
+      <a href="#about" class="nav-item" data-section="about">About</a>
+      <a href="#portfolio" class="nav-item" data-section="portfolio">Portfolio</a>
+      <a href="#contact" class="nav-item" data-section="contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ================= HOME SECTION ================= -->
+    <section id="home" class="section hero-section">
+      <div class="hero-grid">
+        <div class="hero-text reveal">
+          <div class="location-pill">
+            <span class="pulse-dot"></span>
+            <span>📍 Bekasi, Indonesia</span>
+          </div>
+          <h1 class="hero-name">
+            <span class="accent-gradient">Ramadhan</span><br />
+            Saputra
+          </h1>
+          <div class="typing-line">
+            <span id="typingText"></span><span class="cursor">|</span>
+          </div>
+          <p class="hero-desc">
+            Pelajar TKJ yang senang main Roblox, sekaligus belajar membangun web modern.
+          </p>
+          <div class="hero-cta">
+            <a href="#portfolio" class="btn btn-primary">🚀 Lihat Portfolio</a>
+            <a href="#contact" class="btn btn-outline">✈️ Hubungi Saya</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="photo-arch">
+            <div class="arch-glow"></div>
+            <!-- GANTI FOTO KAMU DI SINI -->
+            <img
+              src="images/profil.png"
+              alt="Foto Profil"
+              onerror="this.src='https://placehold.co/500x580/0c192c/38bdf8?text=Foto+Kamu+(images/profil.png)'"
+            />
+            <div class="photo-fade"></div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-down" aria-label="Scroll ke bawah">↓</a>
+    </section>
+
+    <!-- ================= ABOUT SECTION ================= -->
+    <section id="about" class="section">
+      <div class="section-header reveal">
+        <span class="section-tag">01 • ABOUT ME</span>
+        <h2>Kenalan dulu, yuk</h2>
+      </div>
+
+      <div class="about-top-grid">
+        <div class="about-photo-card reveal">
+          <span class="corner-icon">💠</span>
+          <!-- GANTI FOTO ABOUT KAMU DI SINI -->
+          <img
+            src="images/about.png"
+            alt="Foto About"
+            onerror="this.src='https://placehold.co/450x520/0c192c/38bdf8?text=Foto+About+Kamu'"
+          />
+        </div>
+
+        <div class="about-info reveal">
+          <p class="about-bio">
+            Halo, saya <strong>Ramadhan Saputra</strong>, pelajar kelas XI jurusan Teknik Komputer dan Jaringan (TKJ) di SMK Bina Mandiri Kota Bekasi.
+          </p>
+          <p class="about-bio muted">
+            Gua juga belajar bikin website pakai JS, CSS, HTML. Oh iye, gua bikin web ini tuh cuma gabut wkwkwk.
+          </p>
+
+          <h3 class="sub-heading">✨ Minat & Hobi</h3>
+          <div class="hobby-grid">
+            <div class="hobby-card wide">
+              <div class="mini-gallery">
+                <figure>
+                  <img src="images/gym-1.jpg" alt="Foto latihan gym pertama" onerror="this.src='https://placehold.co/160x180/0f223d/7dd3fc?text=Foto+Gym+1'" />
+                </figure>
+                <figure>
+                  <img src="images/gym-2.jpg" alt="Foto latihan gym kedua" onerror="this.src='https://placehold.co/160x180/0f223d/7dd3fc?text=Foto+Gym+2'" />
+                </figure>
+              </div>
+              <div class="hobby-body">
+                <h4>💪 Gym</h4>
+                <p>Saya tertarik menjaga kebugaran tubuh dan berlatih di gym.</p>
+              </div>
+            </div>
+
+            <div class="hobby-card">
+              <h4>🛠️ Ngoprek & Coding</h4>
+              <p>Senang belajar teknologi, mengulik perangkat, dan membuat tampilan web.</p>
+            </div>
+
+            <div class="hobby-card">
+              <h4>🎮 Game</h4>
+              <p>Suka bermain game, terutama Roblox.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TIMELINE PENDIDIKAN & PENGALAMAN -->
+      <div class="timeline-grid">
+        <div class="glass-panel reveal">
+          <div class="panel-title">
+            <span class="icon-circle">🎓</span>
+            <h3>Riwayat Pendidikan</h3>
+          </div>
+          <div class="timeline">
+<div class="timeline-item">
+  <span class="tl-date">2026 — Sekarang</span>
+  <h4>SMK Bina Mandiri Kota Bekasi</h4>
+  <p class="tl-role">Teknik Komputer dan Jaringan (TKJ) · Kelas XI · sedang berjalan</p>
+  <a class="address-box" href="https://www.google.com/maps/search/?api=1&amp;query=SMK%20BINA%20MANDIRI%2C%20Jl.%20Bintara%20IX%20No.7%204%2C%20RT.001%2FRW.005%2C%20Bintara%2C%20Kec.%20Bekasi%20Bar.%2C%20Kota%20Bks%2C%20Jawa%20Barat%2017134" target="_blank" rel="noopener">📍 Jl. Bintara IX No.7 4, RT.001/RW.005, Bintara, Kec. Bekasi Bar., Kota Bks, Jawa Barat 17134</a>
+</div>
+<div class="timeline-item">
+  <span class="tl-date">Lulus 2025</span>
+  <h4>SMP Nurjamilah</h4>
+  <p class="tl-role">Sekolah Menengah Pertama · Lulus</p>
+  <div class="address-box">📍 12, Jl. Bintara No.27, RT.003/RW.012, Kranji, Kec. Bekasi Bar., Kota Bks, Jawa Barat 17135</div>
+</div>
+<div class="timeline-item">
+  <span class="tl-date">Lulus 2022</span>
+  <h4>SDN Kranji V</h4>
+  <p class="tl-role">Sekolah Dasar · Lulus</p>
+  <div class="address-box">📍 Jl. Pemuda Kranji No.1, RT.004/RW.014, Kranji, Kec. Bekasi Bar., Kota Bks, Jawa Barat 17135</div>
+</div>
+<div class="timeline-item">
+  <span class="tl-date">Lulus 2016</span>
+  <h4>TK Bakti Pertiwi</h4>
+  <p class="tl-role">Taman Kanak-kanak · Lulus</p>
+  <div class="address-box">📍 QXCF+F79, RT.002/RW.002, Kranji, Kec. Bekasi Bar., Kota Bks, Jawa Barat 17135</div>
+</div>
+          </div>
+        </div>
+
+        <div class="glass-panel reveal">
+          <div class="panel-title">
+            <span class="icon-circle">💼</span>
+            <h3>Pengalaman</h3>
+          </div>
+          <div class="experience-block">
+            <h4>Praktik Kerja Lapangan / Proyek Utama</h4>
+            <p class="exp-loc">📍 Bekasi Cyber Park Mall</p>
+            <ul class="exp-list">
+              <li>Merakit PC</li>
+              <li>Menginstal sistem operasi Windows</li>
+              <li>Menginstal aplikasi dan Microsoft Office</li>
+              <li>Merapikan barang</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="experience-stats reveal" aria-label="Ringkasan pengalaman PKL">
+        <article class="experience-stat">
+          <strong>15+</strong>
+          <span>Instalasi Sistem Operasi Windows</span>
+        </article>
+        <article class="experience-stat">
+          <strong>25+</strong>
+          <span>Instalasi Aplikasi dan Microsoft Office</span>
+        </article>
+        <article class="experience-stat">
+          <strong>12+</strong>
+          <span>PC Dirakit</span>
+        </article>
+        <article class="experience-stat">
+          <strong>2 bln</strong>
+          <span>Pengalaman PKL</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= PORTFOLIO SECTION ================= -->
+    <section id="portfolio" class="section">
+      <div class="section-header reveal">
+        <span class="section-tag">02 • PORTFOLIO</span>
+        <h2>Project & Keahlian</h2>
+        <p>Gabungan project web, eksperimen kreatif, dan studi kasus yang pernah saya kerjakan.</p>
+      </div>
+
+      <!-- TAB SWITCHER -->
+      <div class="tab-bar reveal">
+        <button class="tab-btn active" data-tab="projectsTab">📁 Projects</button>
+        <button class="tab-btn" data-tab="stackTab">⚙️ Tech Stack</button>
+      </div>
+
+      <!-- TAB 1: PROJECTS -->
+      <div id="projectsTab" class="tab-content active">
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <div class="card-top">
+              <span class="icon-circle">🖥️</span>
+              <span class="badge-pill">Studi Kasus Hardware</span>
+            </div>
+            <h3>PC Assembly &amp; Windows Deployment</h3>
+            <p>Merakit PC standar, lalu menginstal Windows 11, driver, dan melakukan stress test sampai stabil.</p>
+            <div class="card-tags">
+              <span>Rakit PC</span>
+              <span>Windows</span>
+              <span>Driver</span>
+            </div>
+            <button class="proof-link" type="button" data-proof="0">Lihat Bukti ↗</button>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="card-top">
+              <span class="icon-circle">🔧</span>
+              <span class="badge-pill">Software Setup</span>
+            </div>
+            <h3>Menginstal Operasi Windows &amp; Aplikasi</h3>
+            <p>Menginstal sistem operasi Windows dan aplikasi sesuai kebutuhan pengguna.</p>
+            <div class="card-tags">
+              <span>Windows</span>
+              <span>Aplikasi</span>
+              <span>Setup</span>
+            </div>
+            <button class="proof-link" type="button" data-proof="2">Lihat Bukti ↗</button>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="card-top">
+              <span class="icon-circle">⚡</span>
+              <span class="badge-pill">Web Project</span>
+            </div>
+            <h3>Space Portfolio Website</h3>
+            <p>Website portfolio bertema luar angkasa ini — dibangun dengan JS, CSS, dan HTML.</p>
+            <div class="card-tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JS</span>
+            </div>
+            <button class="proof-link" type="button" data-proof="5">Lihat Bukti ↗</button>
+          </article>
+        </div>
+      </div>
+
+      <!-- TAB 2: TECH STACK -->
+      <div id="stackTab" class="tab-content">
+        <div class="stack-grid">
+          <div class="stack-card">
+            <div class="stack-head"><span>HTML5 & CSS3</span><span>90%</span></div>
+            <div class="skill-bar"><div style="width: 90%"></div></div>
+          </div>
+          <div class="stack-card">
+            <div class="stack-head"><span>JavaScript (ES6+)</span><span>80%</span></div>
+            <div class="skill-bar"><div style="width: 80%"></div></div>
+          </div>
+          <div class="stack-card">
+            <div class="stack-head"><span>Hardware & Jaringan</span><span>85%</span></div>
+            <div class="skill-bar"><div style="width: 85%"></div></div>
+          </div>
+          <div class="stack-card">
+            <div class="stack-head"><span>UI Design & VS Code</span><span>88%</span></div>
+            <div class="skill-bar"><div style="width: 88%"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- GALERI DOKUMENTASI (FOTO KAMU ISI SENDIRI) -->
+      <div class="gallery-section reveal">
+        <div class="section-header compact">
+          <h3>Galeri Dokumentasi</h3>
+          <p>Klik foto di bawah untuk melihat ukuran penuh. Ganti file di folder <code>images/</code> dengan foto kamu sendiri.</p>
+        </div>
+
+        <div class="polaroid-deck">
+          <div class="polaroid-card tilt-left" data-caption="Merakit PC">
+  <img src="images/dokumentasi-merakit-pc-1.jpeg" alt="Dokumentasi Merakit PC, foto 1" />
+  <span class="polaroid-tag"># Merakit PC</span>
+</div>
+<div class="polaroid-card tilt-slight-left" data-caption="Merakit PC">
+  <img src="images/dokumentasi-merakit-pc-2.jpeg" alt="Dokumentasi Merakit PC, foto 2" />
+  <span class="polaroid-tag"># Merakit PC</span>
+</div>
+          <div class="polaroid-card center-card" data-caption="Instalasi Windows & Aplikasi">
+  <img src="images/dokumentasi-install-windows.jpeg" alt="Proses instalasi Windows 11" />
+  <span class="polaroid-tag"># Instalasi Windows & Aplikasi</span>
+</div>
+<div class="polaroid-card tilt-right" data-caption="Instalasi Windows & Aplikasi">
+  <img src="images/dokumentasi-install-aplikasi.jpeg" alt="Proses instalasi aplikasi pada laptop" />
+  <span class="polaroid-tag"># Instalasi Windows & Aplikasi</span>
+</div>
+<div class="polaroid-card center-card" data-caption="Instalasi Windows & Aplikasi">
+  <img src="images/dokumentasi-install-zoom.jpeg" alt="Proses memasang Zoom Installer" />
+  <span class="polaroid-tag"># Instalasi Windows & Aplikasi</span>
+</div>
+<div class="polaroid-card tilt-left" data-caption="Space Portfolio Website">
+  <img src="images/dokumentasi-space-portfolio.png" alt="Screenshot kode Space Portfolio Website di VS Code" />
+  <span class="polaroid-tag"># Space Portfolio Website</span>
+</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT & KOMENTAR SECTION ================= -->
+    <section id="contact" class="section">
+      <div class="section-header reveal">
+        <span class="section-tag">03 • CONTACT</span>
+        <h2>Mari terhubung</h2>
+        <p>Mau kolaborasi, diskusi project, atau sekadar menyapa? Kirim pesan aja.</p>
+      </div>
+
+      <div class="social-stack reveal">
+        <a href="https://wa.me/6281285986416" target="_blank" rel="noopener" class="social-row">
+          <div class="social-left">
+            <span class="icon-circle">💬</span>
+            <div>
+              <h4>WhatsApp</h4>
+              <p>Chat langsung</p>
+            </div>
+          </div>
+          <span class="ext-icon">↗</span>
+        </a>
+
+        <a href="https://www.instagram.com/ramazzz404?knvt=MTh3OTRsb2VrMXVhcw==" target="_blank" rel="noopener" class="social-row">
+          <div class="social-left">
+            <span class="icon-circle">📸</span>
+            <div>
+              <h4>Instagram</h4>
+              <p>@ramazzz404</p>
+            </div>
+          </div>
+          <span class="ext-icon">↗</span>
+        </a>
+
+        <a href="https://www.tiktok.com/@ramzzz99999?_r=1&_t=ZS-9CC7Ji5L0N7" target="_blank" rel="noopener" class="social-row">
+          <div class="social-left">
+            <span class="icon-circle">🎵</span>
+            <div>
+              <h4>TikTok</h4>
+              <p>@ramzzz99999</p>
+            </div>
+          </div>
+          <span class="ext-icon">↗</span>
+        </a>
+
+        <a href="https://maps.app.goo.gl/qXEdMz1rFUz9n63BA" target="_blank" rel="noopener" class="social-row">
+          <div class="social-left">
+            <span class="icon-circle">📍</span>
+            <div>
+              <h4>Lokasi</h4>
+              <p>Jl. Lapangan No.17, RT.007/RW.008, Kranji, Kec. Bekasi Bar., Kota Bks, Jawa Barat 17134</p>
+            </div>
+          </div>
+          <span class="ext-icon">↗</span>
+        </a>
+      </div>
+
+      <!-- BOARD KOMENTAR INTERAKTIF -->
+      <div class="comments-grid reveal">
+        <div class="glass-panel">
+          <h3 class="comment-title">💬 Tinggalkan Komentar</h3>
+          <form id="commentForm" class="comment-form">
+            <input type="text" id="commentName" placeholder="Nama (opsional)" maxlength="40" />
+            <textarea id="commentText" rows="4" placeholder="Tulis komentar kamu di sini..." required maxlength="300"></textarea>
+
+            <div class="avatar-upload">
+              <label class="upload-label">Foto Profil (opsional)</label>
+              <div class="upload-row">
+                <img id="avatarPreview" src="" alt="" class="avatar-preview hidden" />
+                <div id="avatarPlaceholder" class="avatar-placeholder">👤</div>
+                <label for="avatarInput" class="upload-btn">🖼️ Upload foto</label>
+                <input type="file" id="avatarInput" accept="image/png, image/jpeg, image/webp" hidden />
+              </div>
+              <small>Maksimal 2MB • JPG, PNG, WEBP</small>
+            </div>
+
+            <button type="submit" class="btn btn-primary full-width">✈️ Kirim Komentar</button>
+          </form>
+        </div>
+
+        <div class="glass-panel">
+          <h3 class="comment-title">🗨️ Komentar (<span id="commentCount">0</span>)</h3>
+          <div id="commentList" class="comment-list"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Ramadhan Saputra • Built with ⚡ & Sky Blue Theme</p>
+  </footer>
+
+  <!-- LIGHTBOX MODAL UNTUK ZOOM FOTO -->
+  <div id="lightbox" class="lightbox">
+    <button id="closeLightbox" class="lightbox-close">✕</button>
+    <img id="lightboxImg" src="" alt="Preview Foto" />
+    <p id="lightboxCaption"></p>
+  </div>
+
+  <script src="script.js?v=12"></script>
+</body>
+</html>
