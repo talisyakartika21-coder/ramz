@@ -217,3 +217,36 @@ main{width:min(1120px,calc(100% - 40px));margin:auto}.section{padding:120px 0 55
   .polaroid-card{padding:8px 8px 10px}
   .polaroid-card img{aspect-ratio:3/4}
 }
+
+/* Overlapping photo collage, with responsive row counts */
+.polaroid-deck{grid-template-columns:repeat(4,minmax(0,1fr));column-gap:0;row-gap:0;padding:18px 10px 0;align-items:start}
+.polaroid-card:nth-child(n){grid-column:auto;grid-row:auto;margin:0;position:relative}
+.polaroid-card:nth-child(1){z-index:1;transform:rotate(-3deg) translate(10px,12px)}
+.polaroid-card:nth-child(2){z-index:2;transform:rotate(3deg) translate(-8px,-2px)}
+.polaroid-card:nth-child(3){z-index:3;transform:rotate(-2deg) translate(8px,14px)}
+.polaroid-card:nth-child(4){z-index:4;transform:rotate(3deg) translate(-10px,0)}
+.polaroid-card:nth-child(5){z-index:5;margin-top:-58px;transform:rotate(-2.5deg) translate(12px,0)}
+.polaroid-card:nth-child(6){z-index:6;margin-top:-58px;transform:rotate(2.5deg) translate(-10px,-5px)}
+.polaroid-card:hover{z-index:20;transform:translateY(-8px) rotate(0) scale(1.035)}
+.polaroid-card.is-shaking{z-index:30}
+@media(max-width:1000px){
+  .polaroid-deck{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .polaroid-card:nth-child(n){grid-column:auto;grid-row:auto}
+  .polaroid-card:nth-child(1){z-index:1;transform:rotate(-3deg) translate(9px,12px)}
+  .polaroid-card:nth-child(2){z-index:2;transform:rotate(3deg) translate(-7px,-3px)}
+  .polaroid-card:nth-child(3){z-index:3;transform:rotate(-2deg) translate(8px,10px)}
+  .polaroid-card:nth-child(4){z-index:4;margin-top:-48px;transform:rotate(3deg) translate(-8px,0)}
+  .polaroid-card:nth-child(5){z-index:5;margin-top:-48px;transform:rotate(-2deg) translate(9px,-4px)}
+  .polaroid-card:nth-child(6){z-index:6;margin-top:-48px;transform:rotate(2deg) translate(-8px,2px)}
+}
+@media(max-width:600px){
+  .polaroid-deck{grid-template-columns:repeat(2,minmax(0,1fr));padding:12px 9px 0}
+  .polaroid-card:nth-child(1){z-index:1;transform:rotate(-3deg) translate(7px,10px)}
+  .polaroid-card:nth-child(2){z-index:2;transform:rotate(3deg) translate(-7px,-2px)}
+  .polaroid-card:nth-child(3){z-index:3;margin-top:-38px;transform:rotate(-2.5deg) translate(6px,0)}
+  .polaroid-card:nth-child(4){z-index:4;margin-top:-38px;transform:rotate(3deg) translate(-6px,-5px)}
+  .polaroid-card:nth-child(5){z-index:5;margin-top:-38px;transform:rotate(-2deg) translate(7px,0)}
+  .polaroid-card:nth-child(6){z-index:6;margin-top:-38px;transform:rotate(2deg) translate(-6px,-3px)}
+  .polaroid-card:hover{transform:translateY(-5px) rotate(0) scale(1.02)}
+}
+@media(prefers-reduced-motion:reduce){.polaroid-card:nth-child(n){transform:none!important;margin-top:0!important}}
