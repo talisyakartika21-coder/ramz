@@ -161,3 +161,59 @@ main{width:min(1120px,calc(100% - 40px));margin:auto}.section{padding:120px 0 55
   .lightbox-close{top:10px;right:10px}
   .footer{padding:24px 14px;font-size:.78rem}
 }
+
+/* Neat documentation gallery: evenly spaced, no overlapping cards */
+.polaroid-deck{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;gap:22px;padding:12px 0 8px}
+.polaroid-card:nth-child(n){grid-column:auto;grid-row:auto;margin:0;transform:none}
+.polaroid-card{width:100%;padding:10px 10px 13px;border-radius:20px}
+.polaroid-card img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:13px}
+.polaroid-tag{min-height:2.6em;padding:10px 4px 2px;text-align:left;font-size:.78rem;line-height:1.4;overflow-wrap:anywhere}
+.polaroid-card:hover{transform:translateY(-5px);z-index:2}
+@media(max-width:800px){.polaroid-deck{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.polaroid-card:nth-child(n){grid-column:auto;grid-row:auto;transform:none}}
+@media(max-width:380px){.polaroid-deck{grid-template-columns:1fr;gap:14px}.polaroid-card{max-width:320px;margin-inline:auto}.polaroid-card img{aspect-ratio:4/3}}
+
+/* Portrait photo cards in a lightly staggered collage */
+.polaroid-deck{grid-template-columns:repeat(12,minmax(0,1fr));column-gap:12px;row-gap:10px;align-items:start;padding:14px 5px 0}
+.polaroid-card{padding:9px 9px 12px;border-radius:22px}
+.polaroid-card:nth-child(1){grid-column:1/span 3;transform:rotate(-2.5deg) translateY(12px)}
+.polaroid-card:nth-child(2){grid-column:4/span 3;transform:rotate(2deg) translateY(-4px)}
+.polaroid-card:nth-child(3){grid-column:7/span 3;transform:rotate(-1.5deg) translateY(10px)}
+.polaroid-card:nth-child(4){grid-column:10/span 3;transform:rotate(2.5deg) translateY(-2px)}
+.polaroid-card:nth-child(5){grid-column:3/span 4;transform:rotate(-2deg) translateY(-22px)}
+.polaroid-card:nth-child(6){grid-column:7/span 4;transform:rotate(2deg) translateY(-14px)}
+.polaroid-card img{aspect-ratio:4/5;object-fit:cover;border-radius:15px}
+.polaroid-card img[src$="dokumentasi-space-portfolio.png"]{aspect-ratio:16/10;object-fit:contain;background:#080f1d}
+.polaroid-card:hover{transform:translateY(-5px) rotate(0) scale(1.015)}
+@media(max-width:800px){
+  .polaroid-deck{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 12px;padding:10px 3px}
+  .polaroid-card:nth-child(n){grid-column:auto;grid-row:auto;margin:0}
+  .polaroid-card:nth-child(odd){transform:rotate(-1.4deg)}
+  .polaroid-card:nth-child(even){transform:rotate(1.4deg)}
+  .polaroid-card img{aspect-ratio:4/5}
+  .polaroid-card img[src$="dokumentasi-space-portfolio.png"]{aspect-ratio:4/3}
+}
+@media(max-width:380px){
+  .polaroid-deck{grid-template-columns:1fr;gap:14px}
+  .polaroid-card:nth-child(n){transform:none}
+  .polaroid-card{width:min(100%,300px);margin-inline:auto}
+}
+
+/* Final responsive sizing for documentation photos */
+.polaroid-deck{column-gap:18px;row-gap:22px}
+.polaroid-card img{aspect-ratio:3/4}
+.polaroid-card img[src$="dokumentasi-space-portfolio.png"]{aspect-ratio:4/3}
+@media(max-width:1000px){
+  .polaroid-deck{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 14px}
+  .polaroid-card:nth-child(n){grid-column:auto;grid-row:auto;margin:0}
+  .polaroid-card:nth-child(odd){transform:rotate(-1.2deg)}
+  .polaroid-card:nth-child(even){transform:rotate(1.2deg)}
+  .polaroid-card img{aspect-ratio:3/4}
+  .polaroid-card img[src$="dokumentasi-space-portfolio.png"]{aspect-ratio:4/3}
+}
+@media(max-width:600px){
+  .polaroid-deck{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 11px}
+  .polaroid-card:nth-child(odd){transform:rotate(-1deg)}
+  .polaroid-card:nth-child(even){transform:rotate(1deg)}
+  .polaroid-card{padding:8px 8px 10px}
+  .polaroid-card img{aspect-ratio:3/4}
+}
