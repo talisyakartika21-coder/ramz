@@ -116,3 +116,48 @@ main{width:min(1120px,calc(100% - 40px));margin:auto}.section{padding:120px 0 55
 .cosmos-earth{width:30px;height:30px;border-radius:50%;background:radial-gradient(ellipse at 32% 40%,#34d399 0 14%,transparent 15%),radial-gradient(ellipse at 62% 31%,#22c55e 0 17%,transparent 18%),radial-gradient(ellipse at 60% 70%,#4ade80 0 12%,transparent 13%),radial-gradient(circle at 35% 25%,#bfdbfe,#38bdf8 50%,#1d4ed8 82%);box-shadow:0 0 16px rgba(56,189,248,.8)}
 @keyframes cosmos-single-object{0%{opacity:0;transform:translate(-50%,-50%) scale(.2) rotate(-35deg)}25%{opacity:1;transform:translate(-50%,-50%) scale(1.15) rotate(0)}100%{opacity:0;transform:translate(-50%,-65px) scale(.85) rotate(20deg)}}
 @media(prefers-reduced-motion:reduce){.click-cosmos-object{animation-duration:.25s}}
+
+/* Phone portrait layout */
+@media screen and (max-width:600px) and (orientation:portrait){
+  html,body{width:100%;overflow-x:hidden}
+  main{width:calc(100% - 28px);max-width:480px}
+  .nav-wrapper{top:8px;padding:0 8px}
+  .pill-nav{width:100%;gap:0;padding:4px}
+  .nav-item{flex:1;padding:8px 4px;text-align:center;font-size:.72rem;white-space:nowrap}
+  .section{padding:76px 0 32px;scroll-margin-top:64px}
+  .hero-section{min-height:auto;padding-top:112px;padding-bottom:28px}
+  .hero-grid{grid-template-columns:minmax(0,1fr);gap:28px}
+  .hero-text{width:100%;text-align:center}
+  .hero-name{font-size:clamp(2.55rem,12vw,3.3rem);overflow-wrap:anywhere}
+  .typing-line{font-size:clamp(.78rem,3.8vw,.92rem);white-space:normal;overflow-wrap:anywhere}
+  .hero-desc{max-width:100%;font-size:.93rem;line-height:1.6}
+  .hero-cta{display:grid;grid-template-columns:1fr;gap:10px}
+  .hero-cta .btn{width:100%}
+  .photo-arch{width:min(78vw,290px);height:350px}
+  .section-header{margin-bottom:24px;padding-inline:4px}
+  .section-header h2{font-size:clamp(1.8rem,8vw,2.2rem)}
+  .about-top-grid,.timeline-grid,.projects-grid,.stack-grid,.social-stack,.comments-grid{grid-template-columns:minmax(0,1fr);gap:14px}
+  .about-top-grid{gap:24px}
+  .about-photo-card{width:min(100%,260px);max-width:260px;height:auto;aspect-ratio:.533;margin:0 auto}
+  .hobby-grid{grid-template-columns:minmax(0,1fr);gap:10px}
+  .hobby-card.wide{grid-column:auto;grid-template-columns:minmax(0,1fr);gap:14px}
+  .mini-gallery{width:100%;max-width:230px;margin-inline:auto}
+  .timeline-grid{margin-top:28px}
+  .glass-panel,.project-card{padding:18px}
+  .experience-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .experience-stat{min-width:0;min-height:120px;padding:14px 8px;border-radius:20px}
+  .experience-stat span{font-size:.78rem;overflow-wrap:anywhere}
+  .polaroid-deck{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:8px 1px}
+  .polaroid-card:nth-child(n){grid-column:auto;transform:none}
+  .polaroid-card{min-width:0;padding:7px;border-radius:15px}
+  .polaroid-card img{aspect-ratio:1/1;border-radius:10px}
+  .polaroid-tag{font-size:.64rem;line-height:1.35;overflow-wrap:anywhere}
+  .social-row{min-width:0;padding:14px}
+  .comment-form input,.comment-form textarea{font-size:16px}
+  .comment-user>div{padding-right:0}
+  .comment-time{position:static;display:block;margin:5px 0 0 49px}
+  .lightbox{padding:16px}
+  .lightbox img{max-width:92vw;max-height:76vh;object-fit:contain}
+  .lightbox-close{top:10px;right:10px}
+  .footer{padding:24px 14px;font-size:.78rem}
+}
